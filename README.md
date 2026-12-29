@@ -2,5 +2,8 @@
 
 # Merry Christmas 2026
 
-Ho! Ho! Ho! Merry Christmas!🎄🎄
+**Ho! Ho! Ho! Merry Christmas!🎄🎄**
 
+There's a couple of important lessons to learn from this quick project;
+- *Recipients did not turn the audio on:* zforgot to include any indicator that there's audio
+- *Recipients stopped playing after finding the secret character:* maybe add a little toast which says "Now play - Cat Version" on top as indicator
